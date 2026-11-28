@@ -13,3 +13,4 @@
 | 9 | 2026-11-25 | Longest Consecutive Sequence | Hash Map, Union | O(n) / O(n) | 19 | Unaided | Designing a dict that both tracks seen values and keeps accurate numbers for boundaries | — |
 | 10 | 2026-11-26 | Valid Parentheses | Stack | O(n) / O(n) | 7 | Unaided | NA | — |
 | 11 | 2026-11-27 | Valid Palindrome | Two Pointer | O(n) / O(1) | 11 | Unaided | NA | — |
+| 12 | 2026-11-28 | 3Sum | Two Pointer | O(n^2) / O(n) | 12 | Hint | Small concept hint | — |
