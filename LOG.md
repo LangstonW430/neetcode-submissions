@@ -1,7 +1,7 @@
 # Blind 75 problem log
 
-| # | Date | Problem | Pattern | Time / Space | Min | Unaided / Hint / Looked up | What tripped me | Redo |
-|---|------|---------|---------|--------------|-----|----------------------------|-----------------|------|
+| # | Date | Problem | Pattern | Time / Space | Min |
+|---|------|---------|---------|--------------|-----|
 | 1 | 2026-11-16 | Two Sum | Complement lookup | O(n) / O(n) | 10 |
 | 2 | 2026-11-16 | Valid Anagram | Counting map | O(n) / O(1) (26-letter alphabet) | 3 |
 | 3 | 2026-11-18 | Contains Duplicate | Seen Set | O(n) / O(n) | 2 |
