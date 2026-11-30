@@ -14,4 +14,4 @@
 | 10 | 2026-11-26 | Valid Parentheses | Stack | O(n) / O(n) | 7 |
 | 11 | 2026-11-27 | Valid Palindrome | Two Pointer | O(n) / O(1) | 11 |
 | 12 | 2026-11-28 | 3Sum | Two Pointer | O(n^2) / O(n) | 12 |
-| 13 | 2026-11-30 | Container With Most Water | O(n) / O(1) | 14 |
+| 13 | 2026-11-30 | Container With Most Water | Two Pointer | O(n) / O(1) | 14 |
