@@ -15,3 +15,4 @@
 | 11 | 2026-11-27 | Valid Palindrome | Two Pointer | O(n) / O(1) | 11 |
 | 12 | 2026-11-28 | 3Sum | Two Pointer | O(n^2) / O(n) | 12 |
 | 13 | 2026-11-30 | Container With Most Water | Two Pointer | O(n) / O(1) | 14 |
+| 14 | 2026-12-5 | Find Minimum in Rotated Sorted Array | Binary Search | O(logn) / O(1) | 17 |
